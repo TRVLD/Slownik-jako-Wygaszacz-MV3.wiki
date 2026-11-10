@@ -1,0 +1,1 @@
+Słownik to na razie niewielki gadget, ale może Cię zaciekawi:) 
